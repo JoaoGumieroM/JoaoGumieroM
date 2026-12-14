@@ -1,5 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36330254/README.md)
-# Jo-oGumieroM<div align="center">
+# JoãoGumieroM<div align="center">
 
 # João Guilherme
 
