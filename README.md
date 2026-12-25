@@ -32,9 +32,9 @@ Atualmente atuo com suporte e sistemas na **Tech2work**. Antes, trabalhei na **C
 | **Memora** | Plataforma de aprendizagem com IA: React, Vite, Node.js, Express, PWA e Vitest | TCC em equipe · FECAP |
 | **MAYA (MayaRPG)** | CRM web/mobile, Figma, dashboard e testes unitários em Java e Python | Projeto de 2026 |
 | **Gestão Operacional e API Conversacional** | Node.js, TypeScript, Express, webhooks e protótipo de ERP móvel | Projeto de 2026 |
-| **DentaConecta** | Especificação de solução B2B: Termo de Abertura, EAP, riscos e orçamento | Projeto acadêmico em equipe |
+| **DentaConecta** | Especificação de solução B2B: Termo de Abertura, EAP, riscos e orçamento | Projeto Pessoal |
 | **DashHome** | Monitoramento de consumo em tempo real, automação e dashboard | Protótipo · FECAP Tech Week 2025 |
-| **Spidergame** | Jogo de navegador em JavaScript puro, publicado no GitHub Pages | Pessoal · em desenvolvimento |
+| **Spidergame** | Jogo de navegador em JavaScript puro, publicado no GitHub Pages | Projeto Pessoal · em desenvolvimento |
 
 ## Kit de ferramentas técnicas
 
